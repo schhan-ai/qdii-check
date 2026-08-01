@@ -73,10 +73,10 @@ class RenderAndSecurityTests(unittest.TestCase):
             validate_url("https://example.com/secret", ["fund.eastmoney.com"])
 
     def test_secret_redaction(self):
-        secret = "SCT1234567890"
+        secret = "TEST_SENDKEY_1234567890"
         redacted = redact_secret(f"failed {secret}", secret)
         self.assertNotIn(secret, redacted)
-        self.assertIn("SCT1", redacted)
+        self.assertIn("TEST", redacted)
 
     def test_config_does_not_contain_serverchan_secret(self):
         with open("config/funds.yaml", encoding="utf-8") as handle:
