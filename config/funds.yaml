@@ -1,0 +1,40 @@
+# Minimal YAML parsed by qdii_alert.config.
+search_keywords:
+  - 纳斯达克100
+  - NASDAQ100
+  - NASDAQ 100
+  - 标普500
+  - S&P 500
+  - SP500
+
+nasdaq100_keywords:
+  - 纳斯达克100
+  - 纳指100
+  - NASDAQ100
+  - NASDAQ 100
+
+sp500_keywords:
+  - 标普500
+  - 标普 500
+  - S&P 500
+  - SP500
+
+exclude_keywords:
+  - 债
+  - REIT
+
+allowed_domains:
+  - fundsuggest.eastmoney.com
+  - fund.eastmoney.com
+  - fundf10.eastmoney.com
+  - fundmobapi.eastmoney.com
+  - api.fund.eastmoney.com
+  - push2his.eastmoney.com
+  - query1.finance.yahoo.com
+  - hq.sinajs.cn
+  - sctapi.ftqq.com
+  - sc.ftqq.com
+
+request_timeout_seconds: 12
+request_retries: 2
+max_response_bytes: 5242880

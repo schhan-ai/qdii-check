@@ -1,0 +1,12 @@
+# Never upload local generated data or deployment tools to Railway.
+data/
+.agents/
+.codex/
+.git/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+tests/

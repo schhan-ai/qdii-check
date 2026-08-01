@@ -1,0 +1,20 @@
+# Local runtime data and generated reports
+data/
+
+# Local agent/editor metadata
+.agents/
+.codex/
+
+# Python cache and test cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environment files and secrets
+.env
+.env.*
+*.log
+
+# OS/editor noise
+Thumbs.db
+.DS_Store

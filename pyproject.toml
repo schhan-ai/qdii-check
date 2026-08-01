@@ -1,0 +1,9 @@
+[project]
+name = "qdii-alert"
+version = "0.1.0"
+description = "Daily QDII quota and performance WeChat alerts"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
